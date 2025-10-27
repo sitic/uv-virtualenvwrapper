@@ -106,7 +106,9 @@ __uvvirtualenvwrapper_setup() {
       venvs=($(lsvirtualenv))
       _describe 'virtualenvs' venvs
     }
-    compdef _virtualenvs workon rmvirtualenv
+    if typeset -f compdef >/dev/null; then
+      compdef _virtualenvs workon rmvirtualenv
+    fi
   fi
 }
 __uvvirtualenvwrapper_setup
