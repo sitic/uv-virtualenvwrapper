@@ -91,6 +91,13 @@ lsvirtualenv() {
   find "$WORKON_HOME" -mindepth 1 -maxdepth 1 -type d -exec basename {} \; 2>/dev/null
 }
 
+__autoload_compdef() {
+  if ! typeset -f compdef >/dev/null; then
+    autoload -Uz compinit
+    compinit
+  fi
+}
+
 # Setup tab completion
 __uvvirtualenvwrapper_setup() {
   if [ -n "${BASH:-}" ]; then
@@ -106,6 +113,7 @@ __uvvirtualenvwrapper_setup() {
       venvs=($(lsvirtualenv))
       _describe 'virtualenvs' venvs
     }
+    __autoload_compdef
     compdef _virtualenvs workon rmvirtualenv
   fi
 }
