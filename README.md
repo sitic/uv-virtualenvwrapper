@@ -15,13 +15,12 @@ A lightweight replacement for [virtualenvwrapper](https://virtualenvwrapper.read
 ### Method 1: Direct Download
 
 1. **Download the script:**
-   Download [uv-virtualenvwrapper.sh](https://github.com/sitic/uv-virtualenvwrapper/blob/main/uv-virtualenvwrapper.sh).
+   - For bash/zsh: Download [uv-virtualenvwrapper.sh](https://github.com/sitic/uv-virtualenvwrapper/blob/main/uv-virtualenvwrapper.sh).
+   - For fish: Download [uv-virtualenvwrapper.fish](https://github.com/sitic/uv-virtualenvwrapper/blob/main/uv-virtualenvwrapper.fish).
 2. **Add to shell config:**
-    Add
-   ```bash
-   source /path/to/uv-virtualenvwrapper.sh
-   ```
-   to your shell configuration file (`~/.bashrc` or `~/.zshrc`).
+   - **Bash**: Add `source /path/to/uv-virtualenvwrapper.sh` to `~/.bashrc`
+   - **Zsh**: Add `source /path/to/uv-virtualenvwrapper.sh` to `~/.zshrc`
+   - **Fish**: Add `source /path/to/uv-virtualenvwrapper.fish` to `~/.config/fish/config.fish`
 
 ### Method 2: Install with `uv`
 1. **Install [uv-virtualenvwrapper](https://pypi.org/project/uv-virtualenvwrapper/)**:
@@ -29,11 +28,9 @@ A lightweight replacement for [virtualenvwrapper](https://virtualenvwrapper.read
     uv tool install uv-virtualenvwrapper
     ```
 2. **Add to shell config:**
-    Add
-   ```bash
-   source $(which uv-virtualenvwrapper.sh)
-   ```
-   to your shell configuration file (`~/.bashrc` or `~/.zshrc`).
+   - **Bash**: Add `source $(which uv-virtualenvwrapper.sh)` to `~/.bashrc`
+   - **Zsh**: Add `source $(which uv-virtualenvwrapper.sh)` to `~/.zshrc`
+   - **Fish**: Add `source (which uv-virtualenvwrapper.fish)` to `~/.config/fish/config.fish`
 
 ## Usage
 
